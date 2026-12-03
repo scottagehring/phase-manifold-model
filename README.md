@@ -43,6 +43,9 @@ The manuscript assigns quantities to each phase of an FTU. The entries in each t
 
 | Quantity | Expression |
 |---|---|
+| Field Transition Unit | Fₜᵤ = B ∘ D ∘ A |
+| Ladder of Light representation | Fₜᵤᴸ = ((c⁰)ₚₗ, (c¹,c²)꜀, (c³)ₖᵦ) |
+| Combined scalar and geometric representation | Fₜᵤᶜ = ((ℓₚ, ψ(z,r)xy), (c², xyz), (c³/kᵦ, xy)) |
 | Spatial description | Fₜᵤᵍ = (ψ(z,r)xy, xyz, xy) |
 | Time | Fₜᵤᵀ = (Tᴮ, Tᴰ, Tᴬ) |
 | Mass | Fₜᵤᴹ = (mₚ, Eᴰ/c², ℏωᴬ/c²) |

@@ -1,6 +1,6 @@
 # Phase Manifold Model
 
-**PMM 4.0.1 · A Total Event Architecture**
+**PMM 4.0.2 · A Total Event Architecture**
 
 > **Time is angular. Space is emergent relational motion. Depth is different. c is stillness.**
 
@@ -14,7 +14,7 @@ During is the realized interaction. Its two internal planar vantages realize act
 
 After retains the completed result as information. The event's active geometry ends, while its record persists.
 
-Each elementary pair interaction is one FTU involving both participants. At completion, each participant receives its own record, with both records referring to one event identity and one event-level source energy.
+Each FTU requires a reciprocal counterpart FTU. Together, the two participant descriptions form one realized pair event, Oᵢ𝒹, counted once. At completion, each participant receives its own record, with both records referring to that event identity and one event-level source energy.
 
 Completed records accumulate in Φ and condition subsequent events, connecting individual event passages into an ongoing physical history:
 
@@ -22,11 +22,11 @@ Before → During → After → accumulated history → next Before
 
 ## Start reading
 
-- [First Principles](./PMM_401_First_Principles.md): start here for an explanation of the ideas and their key equations.
-- [Technical PDF](./PMM_401_Manuscript.pdf): read the full manuscript with typeset mathematics, linked contents, and bookmarks.
-- [Technical Markdown](./PMM_401_Manuscript.md): the master text for this release.
-- [Compact Math](./PMM_401_Compact_Math.md): the compact mathematical reference.
-- [Eye of God (EOG) Extension](./EOG_100_Compact_Math.md): a standalone companion extending PMM’s collective record geometry through information, fidelity, observer accessibility, and horizon thermodynamics.
+- [First Principles](./PMM_402_First_Principles.md): start here for an explanation of the ideas and their key equations.
+- [Technical PDF](./PMM_402_Manuscript.pdf): read the full manuscript with typeset mathematics, linked contents, and bookmarks.
+- [Technical Markdown](./PMM_402_Manuscript.md): the master text for this release.
+- [Compact Math](./PMM_402_Compact_Math.md): the compact mathematical reference.
+- [Eye of God (EOG) Extension](./EOG_101_Compact_Math.md): a standalone companion extending PMM’s collective record geometry through information, fidelity, observer accessibility, and horizon thermodynamics.
 
 ## Central principles
 
@@ -40,14 +40,17 @@ The manuscript follows these ideas at two scales: inside one event, and across a
 
 ## Event quantities
 
-The manuscript assigns quantities to each phase of an FTU. The entries in each tuple follow the order Before, During, After.
+The manuscript assigns quantities to each phase of an FTU. The entries in each tuple follow the order Before, During, After. The angular arrow, gravity readout, Action Ledger and Action Cube are separate readouts.
 
 | Quantity | Expression |
 |---|---|
 | Field Transition Unit | Fₜᵤ = B ∘ D ∘ A |
 | Ladder of Light representation | Fₜᵤᴸ = ((c⁰)ₚₗ, (c¹,c²)꜀, (c³)ₖᵦ) |
 | Combined scalar and geometric representation | Fₜᵤᶜ = ((ℓₚ, ψ(z,r)xy), (c², xyz), (c³/kᵦ, xy)) |
-| Spatial description | Fₜᵤˢᵖ = (ψ(z,r)xy, xyz, xy) |
+| Scalar reference form | Fₜᵤˢᶜ = (ℓₚ, c², c³/kᵦ) |
+| Spatial representation (FTU_x) | Fₜᵤˣ = (Bˣ, Dˣ, Aˣ) = (ψ(z,r)xy, xyz, xy) |
+| Angular information tuple (candidate) | Fₜᵤⁱ = (Bⁱ, Dⁱ, Aⁱ) = (cos²θ, sin(2θ), sin²θ) |
+| Angular arrow (candidate scalar) | Fₜᵤᵃ = Aⁱ − Bⁱ = −cos(2θ) |
 | Time | Fₜᵤᵀ = (Tᴮ, Tᴰ, Tᴬ) |
 | Gravity | Fₜᵤᴳ ≡ ∇φ = −∇lnκ, in m⁻¹ |
 | Mass | Fₜᵤᴹ = (mₚ, Eᴰ/c², ℏωᴬ/c²) |
@@ -72,11 +75,11 @@ The single-FTU description follows contact, internal geometry, and completion. T
 
 PMM describes gravitational response through the relative clock rate κ, set by the gravitational depth of active source records. This ratio defines the clock potential φ = −lnκ and the acceleration readout g = c²∇φ, where ∇φ measures spatial change in that potential.
 
-Part VII of the [manuscript](./PMM_401_Manuscript.md) describes the scope and scientific status of these calculations.
+Part VII of the [manuscript](./PMM_402_Manuscript.md) describes the scope and scientific status of these calculations.
 
 ## Model formulation
 
-PMM describes physical events through a phase manifold. The manuscript distinguishes definitions, adopted principles, conditional calculations, and physical assignments.
+PMM describes physical events through a phase manifold. The manuscript distinguishes identities, adopted laws, postulates, conditional recoveries, candidates, exploratory readouts and open specifications.
 
 The technical manuscript gives the defining equations, assumptions, and comparisons with established physics.
 
@@ -84,9 +87,9 @@ The technical manuscript gives the defining equations, assumptions, and comparis
 
 | Item | Details |
 |---|---|
-| Version | 4.0.1 (401) |
-| Revision | Draft 48 |
-| Release date | December 7, 2026 |
+| Version | 4.0.2 (402) |
+| Revision | Draft 50 |
+| Release date | December 9, 2026 |
 | Author | Scott Gehring, Independent Researcher |
 | ORCID | [0009-0007-6351-637X](https://orcid.org/0009-0007-6351-637X) |
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -95,14 +98,24 @@ The technical manuscript gives the defining equations, assumptions, and comparis
 
 | File | Purpose |
 |---|---|
-| [PMM_401_Manuscript.md](./PMM_401_Manuscript.md) | Master technical manuscript |
-| [PMM_401_Manuscript.pdf](./PMM_401_Manuscript.pdf) | Typeset reading edition |
-| [PMM_401_First_Principles.md](./PMM_401_First_Principles.md) | Introduction to the ideas and key equations |
-| [PMM_401_Compact_Math.md](./PMM_401_Compact_Math.md) | Compact mathematical reference |
+| [PMM_402_Manuscript.md](./PMM_402_Manuscript.md) | Master technical manuscript |
+| [PMM_402_Manuscript.pdf](./PMM_402_Manuscript.pdf) | Typeset reading edition |
+| [PMM_402_First_Principles.md](./PMM_402_First_Principles.md) | Introduction to the ideas and key equations |
+| [PMM_402_Compact_Math.md](./PMM_402_Compact_Math.md) | Compact mathematical reference |
+| [PMM_402_LaTeX.zip](./PMM_402_LaTeX.zip) | LaTeX source and bundled fonts |
+| [PMM_402_Release_Notes.md](./PMM_402_Release_Notes.md) | Release changes and history |
+| [PMM_402_Math_Cross_Check.txt](./PMM_402_Math_Cross_Check.txt) | Mathematical and publication checks |
+| [EOG_101_Compact_Math.md](./EOG_101_Compact_Math.md) | EOG 1.0.1 companion with the 4.0.2 angular-information interface |
+| [EOG_101_Release_Notes.md](./EOG_101_Release_Notes.md) | EOG companion release notes |
 
 The Markdown manuscript is the content source for the PDF. Research companions cited by the manuscript are separate publications.
 
 ## Links
+
+- [Scott Gehring Physics](https://scott-gehring.com/physics/)
+- [Phase Manifold Model on Medium](https://medium.com/phase-manifold-model)
+
+
 
 - [Scott Gehring Physics](https://scott-gehring.com/physics/)
 - [Phase Manifold Model on Medium](https://medium.com/phase-manifold-model)
